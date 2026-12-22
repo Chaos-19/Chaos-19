@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="240" viewBox="0 0 820 240">
+  <defs>
+    <linearGradient id="scan" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#3fb950" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#3fb950" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#3fb950" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="screen"><rect x="1" y="35" width="818" height="204" rx="0"/></clipPath>
+  </defs>
+  <style>
+    .win { fill: #0b0e14; stroke: #2a2f3a; }
+    .bar { fill: #151a23; }
+    .txt { font-family: Consolas, Menlo, monospace; font-size: 15px; fill: #c9d1d9; }
+    .ok { fill: #3fb950; }
+    .warn { fill: #d29922; }
+    .dim { fill: #8b949e; }
+    .accent { fill: #58a6ff; }
+    .line { opacity: 0; animation: appear 0.01s linear forwards; }
+    .l1 { animation-delay: 0.3s; }
+    .l2 { animation-delay: 1.1s; }
+    .l3 { animation-delay: 1.9s; }
+    .l4 { animation-delay: 2.7s; }
+    .l5 { animation-delay: 3.5s; }
+    .l6 { animation-delay: 4.3s; }
+    .l7 { animation-delay: 5.1s; }
+    .cursor { animation: blink 1s step-end infinite; }
+    .scan { animation: sweep 4.5s linear infinite; }
+    .flicker { animation: flick 7s linear infinite; }
+    @keyframes appear { to { opacity: 1; } }
+    @keyframes blink { 0%, 49% { opacity: 1; } 50%, 100% { opacity: 0; } }
+    @keyframes sweep { 0% { transform: translateY(35px); } 100% { transform: translateY(239px); } }
+    @keyframes flick { 0%, 96%, 100% { opacity: 1; } 97% { opacity: .75; } 98% { opacity: 1; } 99% { opacity: .85; } }
+  </style>
+  <rect class="win" x="1" y="1" width="818" height="238" rx="10"/>
+  <rect class="bar" x="1" y="1" width="818" height="34" rx="10"/>
+  <circle cx="24" cy="18" r="6" fill="#ff5f56"/>
+  <circle cx="44" cy="18" r="6" fill="#ffbd2e"/>
+  <circle cx="64" cy="18" r="6" fill="#27c93f"/>
+  <text x="400" y="23" text-anchor="middle" class="txt dim" font-size="13">kalkidan@chaosdev: ~</text>
+  <g clip-path="url(#screen)">
+    <rect class="scan" x="1" y="0" width="818" height="60" fill="url(#scan)"/>
+  </g>
+  <text x="22" y="66" class="txt l1 line flicker"><tspan class="accent">$</tspan> ssh kalkidan@chaosdev</text>
+  <text x="22" y="92" class="txt l2 line">Connecting to Addis Ababa, Ethiopia (EAT, UTC+3)...</text>
+  <text x="22" y="118" class="txt l3 line"><tspan class="ok">[  OK  ]</tspan> access granted</text>
+  <text x="22" y="144" class="txt l4 line"><tspan class="ok">[  OK  ]</tspan> mounted /dev/curiosity and /dev/shipping</text>
+  <text x="22" y="170" class="txt l5 line"><tspan class="ok">[  OK  ]</tspan> loaded Universal Cast, CarryMate, NgPad</text>
+  <text x="22" y="196" class="txt l6 line"><tspan class="warn">[ WARN ]</tspan> coffee reserves low, refill before deploying</text>
+  <text x="22" y="222" class="txt l7 line"><tspan class="accent">$</tspan> whoami <tspan class="dim">→ full-stack engineer, open to work</tspan> <tspan class="cursor">█</tspan></text>
+</svg>
