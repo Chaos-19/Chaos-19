@@ -1,24 +1,29 @@
-## Hi there, I'm Kalkidan Getachew 👋
+# Hi, I'm Kalkidan Getachew 👋
 
-🚀 About Me
-I'm a Software Engineer passionate about open-source development, web technologies, and system design. My journey is fueled by curiosity, a love for problem-solving, and a strong commitment to learning.<br><br>🛠️ I'm currently working on **NgPad app (full-stack) and ML projects**  <br>🐜 I'm looking to collaborate on **AI and ML projects**  <br>🤝 I'm looking for help with **advanced AI/ML concepts**  <br>🌱 I'm currently learning **Artificial Intelligence and Machine Learning**  <br>💬 Ask me about **React, Django, Git, and AI**  <br>⚡ Fun fact **I started my software journey just using Termux!**
+Full-stack engineer in Addis Ababa, Ethiopia. I build products for East Africa, from the mobile app to the backend to the admin panel.
 
+Currently building **Universal Cast**, a casting platform for the East African creative industry, live on web and Android.
 
-## 🌐 Socials:
-[![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:Hirekalkidangetachew@outlook.com) 
+## Featured work
 
-# 💻 Tech Stack:
-![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![Bash Script](https://img.shields.io/badge/bash_script-%23121011.svg?style=for-the-badge&logo=gnu-bash&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![Dart](https://img.shields.io/badge/dart-%230175C2.svg?style=for-the-badge&logo=dart&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Markdown](https://img.shields.io/badge/markdown-%23000000.svg?style=for-the-badge&logo=markdown&logoColor=white) ![Angular.js](https://img.shields.io/badge/angular.js-%23E23237.svg?style=for-the-badge&logo=angularjs&logoColor=white) ![Bootstrap](https://img.shields.io/badge/bootstrap-%238511FA.svg?style=for-the-badge&logo=bootstrap&logoColor=white) ![Django](https://img.shields.io/badge/django-%23092E20.svg?style=for-the-badge&logo=django&logoColor=white) ![EJS](https://img.shields.io/badge/ejs-%23B4CA65.svg?style=for-the-badge&logo=ejs&logoColor=black) ![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB) ![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi) ![Flask](https://img.shields.io/badge/flask-%23000.svg?style=for-the-badge&logo=flask&logoColor=white) ![NPM](https://img.shields.io/badge/NPM-%23CB3837.svg?style=for-the-badge&logo=npm&logoColor=white) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![Redux](https://img.shields.io/badge/redux-%23593d88.svg?style=for-the-badge&logo=redux&logoColor=white) ![React Router](https://img.shields.io/badge/React_Router-CA4245?style=for-the-badge&logo=react-router&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![React Hook Form](https://img.shields.io/badge/React%20Hook%20Form-%23EC5990.svg?style=for-the-badge&logo=reacthookform&logoColor=white) ![React Query](https://img.shields.io/badge/-React%20Query-FF4154?style=for-the-badge&logo=react%20query&logoColor=white) ![Vite](https://img.shields.io/badge/vite-%23646CFF.svg?style=for-the-badge&logo=vite&logoColor=white) ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white) ![Gunicorn](https://img.shields.io/badge/gunicorn-%298729.svg?style=for-the-badge&logo=gunicorn&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white) ![SQLite](https://img.shields.io/badge/sqlite-%2307405e.svg?style=for-the-badge&logo=sqlite&logoColor=white) ![Prisma](https://img.shields.io/badge/Prisma-3982CE?style=for-the-badge&logo=Prisma&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-a08021?style=for-the-badge&logo=firebase&logoColor=ffcd34) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)
-# 📊 GitHub Stats:
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Chaos-19&show_icons=true&theme=dark&hide_border=true" alt="Chaos-19's GitHub Stats"/>
-  <br/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Chaos-19&layout=compact&theme=dark&hide_border=true" alt="Most Used Languages"/>
+| Project | What it is | Stack | Where |
+|---|---|---|---|
+| **Universal Cast** | Casting platform connecting talent, agencies and production houses. Sole developer. | Flutter · NestJS · Next.js · PostgreSQL · Docker | [universalcast.net](https://universalcast.net) · [Google Play](https://play.google.com/store/apps/details?id=com.chaosdev.universalcast) |
+| **CarryMate** | Luggage-carry marketplace: travelers earn by carrying packages for senders | React · TypeScript · Supabase | [Repo](https://github.com/Chaos-19/carrymate) |
+| **NgPad + Tutorial API** | Android learning app with a Django REST backend | Kotlin · Angular · Django REST | [App](https://github.com/Chaos-19/NgPad_Android_clone) · [API](https://github.com/Chaos-19/tutorial_api) |
+| **Face Finder Bot** | Telegram bot that indexes group images and finds matching faces | Python · DeepFace · OpenCV | [Bot](https://t.me/search_reverse_bot) · [Repo](https://github.com/Chaos-19/image_search) |
+| **ytv_downloader** | Telegram bot that downloads YouTube playlists as MP3/MP4, 19 stars | Python · yt-dlp | [Repo](https://github.com/Chaos-19/ytv_downloader) |
+| **Labor Market Intelligence** | Aggregates Telegram job boards and forecasts demand trends | Python · FastAPI · ML | Private, in progress |
 
-<br/>
-<br/>
-<img src="https://nirzak-streak-stats.vercel.app/?user=Chaos-19&theme=dark&hide_border=false" alt="Most Used Languages"/>
+## Stack
 
-</p>
+TypeScript · React · Next.js · Node.js · NestJS · Python · Django · FastAPI · Flutter/Dart · Kotlin · PostgreSQL · Supabase · Docker
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+## Find me
+
+- Portfolio: [kalchaos.vercel.app](https://kalchaos.vercel.app)
+- LinkedIn: [kalkidan-getachew](https://www.linkedin.com/in/kalkidan-getachew-bab252230)
+- Telegram: [@Chaos831](https://t.me/Chaos831)
+- Email: kalgetachew375@gmail.com
+
+⚡ Fun fact: I started my software journey on Termux, a terminal on Android.
